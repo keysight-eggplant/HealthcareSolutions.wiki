@@ -1,6 +1,6 @@
 ## Index
 1. Understanding the Healthcare Landscape
-* Challenges
+* [Challenges](https://github.com/TestPlant/HealthcareSolutions/wiki/Challenges)
 * Opportunities
 * Essential Terms and Jargon
 2. Preparing the Client for Automation
