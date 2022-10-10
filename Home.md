@@ -8,7 +8,7 @@
 * Mining for Granularity
 * Moving Test Steps Out of Scope
 3. Developing Code for Common EMR Installations
-* Epic
+* [Epic](https://github.com/keysight-eggplant/HealthcareSolutions/wiki/Developing-Code-for-Epic)
 * Cerner
 * Allscripts
 4. Tips and Tricks for All EMRs
