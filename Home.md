@@ -12,7 +12,7 @@
 * Cerner
 * Allscripts
 4. Tips and Tricks for All EMRs
-* Rules of Thumb for Using OCR
+* [Rules of Thumb for Using OCR](https://github.com/keysight-eggplant/HealthcareSolutions/wiki/Rules-of-Thumb-for-OCR)
 * Accelerating Development Through Use of Suite Snippets
 
 
