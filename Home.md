@@ -3,7 +3,7 @@
 * [Challenges](https://github.com/TestPlant/HealthcareSolutions/wiki/Challenges)
 * Opportunities
 * Essential Terms and Jargon
-2. Preparing the Client for Automation
+2. Preparing for Automation
 * Assembling Manual Test Scripts
 * Mining for Granularity
 * Moving Test Steps Out of Scope
@@ -11,7 +11,9 @@
 * Epic
 * Cerner
 * Allscripts
-
+4. Tips and Tricks for All EMRs
+* Rules of Thumb for Using OCR
+* Accelerating Development Through Use of Suite Snippets
 
 
 
