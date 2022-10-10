@@ -1,0 +1,3 @@
+# Announcements:
+> We have a new series of scripts available here that will greatly accelerate patient creation for those Epic customers who have a Hyperdrive<sup>TM</sup> instance. Because Epic images are proprietary, we are supplying image placeholders, but you will need to provide your own captures. Make note, however, of the capture resolution (1920x1080) and sizes of each as your captures will need to match the resolution and dimensions closely. Reach out to dave.hester@kesight.com if you have any questions or suggestions.
+> The primary script is CreatePatient_HD.script.
