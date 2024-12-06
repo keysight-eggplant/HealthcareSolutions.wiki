@@ -16,3 +16,5 @@
         * Not all text is "live" and can be selected.
         * Some live text is intentionally spoofed by the EMR (e.g. Allscripts patient header) so that the content on the clipboard is unintelligible.
         * Some Citrix or other security measures may block content from being pasted to the system clipboard.
+
+Find additional details here: https://docs.eggplantsoftware.com/studio/epf-working-with-text/#using-ocr
